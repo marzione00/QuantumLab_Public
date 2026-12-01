@@ -30,7 +30,7 @@ jobs:
           package-manager-cache: false
       # Playwright 1.57 cannot install Chromium on Ubuntu 26.04.
       # Pin the runner; do not use ubuntu-latest until Playwright is updated and retested.
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
       - name: Test models, catalogue, configuration and distribution
